@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ფაკულტეტები</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600&family=Outfit:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="css/table.css">
+</head>
+<body>
+    <nav class="sidebar">
+        <img src="images/auth-logo.svg" alt="Logo">
+        <a href="faculties.html" class="active">ფაკულტეტები</a>
+        <a href="departments.html">დეპარტამენტები</a>
+    </nav>
+
+    <main>
+        <div class="top">
+            <h1>ფაკულტეტები</h1>
+            <a href="#add" class="btn">+ დამატება</a>
+        </div>
+
+        <div class="card">
+            <div class="filters">
+                <input type="search" placeholder="ძებნა...">
+                <select><option>ყველა ფაკულტეტი</option><option>ინფორმატიკისა და მართვის სისტემების</option><option>სამშენებლო</option><option>ენერგეტიკის</option></select>
+                <select><option>ყველა დეპარტამენტი</option><option>პროგრამული ინჟინერიის</option><option>სამოქალაქო ინჟინერიის</option><option>ელექტროენერგეტიკის</option></select>
+                <select><option>სორტირება</option><option>სახელი და გვარი (ა-ჰ)</option><option>სახელი და გვარი (ჰ-ა)</option></select>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>სახელი და გვარი</th>
+                            <th>სტუ-ს ელ. ფოსტა</th>
+                            <th>მობილური</th>
+                            <th>პირადი ელ. ფოსტა</th>
+                            <th>ფაკულტეტი</th>
+                            <th>დეპარტამენტი</th>
+                            <th>სამუშაო პოზიცია</th>
+                            <th>აკადემიური სტატუსი</th>
+                            <th>მოქმედება</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>ნინო ბერიძე</td>
+                            <td>n.beridze@gtu.example</td>
+                            <td>555 00 00 01</td>
+                            <td>n.beridze@example.com</td>
+                            <td>ინფორმატიკისა და მართვის სისტემების</td>
+                            <td>პროგრამული ინჟინერიის</td>
+                            <td>ასისტენტი</td>
+                            <td>სპეციალისტი</td>
+                            <td><a href="#edit" class="action">რედაქტირება</a><a href="#delete" class="action delete">წაშლა</a></td>
+                        </tr>
+                        <tr>
+                            <td>გიორგი კაპანაძე</td>
+                            <td>g.kapanadze@gtu.example</td>
+                            <td>555 00 00 02</td>
+                            <td>g.kapanadze@example.com</td>
+                            <td>სამშენებლო</td>
+                            <td>სამოქალაქო ინჟინერიის</td>
+                            <td>დეპარტამენტის უფროსი</td>
+                            <td>პროფესორი</td>
+                            <td><a href="#edit" class="action">რედაქტირება</a><a href="#delete" class="action delete">წაშლა</a></td>
+                        </tr>
+                        <tr>
+                            <td>მარიამ გელაშვილი</td>
+                            <td>m.gelashvili@gtu.example</td>
+                            <td>555 00 00 03</td>
+                            <td>m.gelashvili@example.com</td>
+                            <td>ენერგეტიკის</td>
+                            <td>ელექტროენერგეტიკის</td>
+                            <td>ლაბორანტი</td>
+                            <td>სპეციალისტი</td>
+                            <td><a href="#edit" class="action">რედაქტირება</a><a href="#delete" class="action delete">წაშლა</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <div class="popup" id="add">
+        <div class="popup-box">
+            <h2>დამატება</h2>
+            <div class="fields">
+                <label>სახელი და გვარი <input type="text"></label>
+                <label>სტუ-ს ელ. ფოსტა <input type="email"></label>
+                <label>მობილური <input type="tel"></label>
+                <label>პირადი ელ. ფოსტა <input type="email"></label>
+                <label>ფაკულტეტი <select><option>აირჩიეთ</option><option>ინფორმატიკისა და მართვის სისტემების</option><option>სამშენებლო</option><option>ენერგეტიკის</option></select></label>
+                <label>დეპარტამენტი <select><option>აირჩიეთ</option><option>პროგრამული ინჟინერიის</option><option>სამოქალაქო ინჟინერიის</option><option>ელექტროენერგეტიკის</option></select></label>
+                <label>სამუშაო პოზიცია <input type="text"></label>
+                <label>აკადემიური სტატუსი <select><option>აირჩიეთ</option><option>პროფესორი</option><option>სპეციალისტი</option></select></label>
+            </div>
+            <div class="popup-buttons">
+                <a href="#" class="btn gray">გაუქმება</a>
+                <a href="#" class="btn">შენახვა</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="popup" id="edit">
+        <div class="popup-box">
+            <h2>რედაქტირება</h2>
+            <div class="fields">
+                <label>სახელი და გვარი <input type="text"></label>
+                <label>სტუ-ს ელ. ფოსტა <input type="email"></label>
+                <label>მობილური <input type="tel"></label>
+                <label>პირადი ელ. ფოსტა <input type="email"></label>
+                <label>ფაკულტეტი <select><option>აირჩიეთ</option><option>ინფორმატიკისა და მართვის სისტემების</option><option>სამშენებლო</option><option>ენერგეტიკის</option></select></label>
+                <label>დეპარტამენტი <select><option>აირჩიეთ</option><option>პროგრამული ინჟინერიის</option><option>სამოქალაქო ინჟინერიის</option><option>ელექტროენერგეტიკის</option></select></label>
+                <label>სამუშაო პოზიცია <input type="text"></label>
+                <label>აკადემიური სტატუსი <select><option>აირჩიეთ</option><option>პროფესორი</option><option>სპეციალისტი</option></select></label>
+            </div>
+            <div class="popup-buttons">
+                <a href="#" class="btn gray">გაუქმება</a>
+                <a href="#" class="btn">შენახვა</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="popup" id="delete">
+        <div class="popup-box small">
+            <h2>ნამდვილად გსურთ წაშლა?</h2>
+            <p>ჩანაწერის აღდგენა შეუძლებელი იქნება.</p>
+            <div class="popup-buttons">
+                <a href="#" class="btn gray">გაუქმება</a>
+                <a href="#" class="btn red">წაშლა</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
